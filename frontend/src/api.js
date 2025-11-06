@@ -1,7 +1,10 @@
 import axios from 'axios'
 
+// Production backend base (updateable)
+export const API_BASE = "https://forumx-backend.onrender.com";
+
 const API = axios.create({ 
-  baseURL: 'http://localhost:5000/api',
+  baseURL: `${API_BASE}/api`,
   timeout: 5000,
   headers: {
     'Content-Type': 'application/json'
